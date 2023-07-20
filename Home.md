@@ -1,5 +1,3 @@
-# 真正的千万级分布式延迟任务系统 Grape
-
 ## Grape简介
 
 2017年初，参考[Beanstalkd](https://github.com/beanstalkd/beanstalkd)的延迟任务管理机制，基于Redis实现了一个高并发、高性能、高可用的分布式延迟任务系统。在点餐、收银、支付等多个业务产品中使用并经受住了考验，先后经历了2次重构后于2019年以Grape项目开源，Github 项目地址：https://github.com/dinstone/grape 。
@@ -42,11 +40,9 @@ Grape 主要提供以下特性:
 4. 延迟任务具备延时、自动重试、优先级等功能。
 5. 延迟任务系统需要具备横向扩展能力，丰富的业务和性能指标监控能力。
 
-## Grape的设计与实现
+## Grape的架构设计
 
-### 核心概念
-
-Grape中的核心概念有：
+### Grape的核心概念
 
 - Job ：业务定义的延迟任务，有以下属性：
     - id，任务ID，由业务系统指定，全局唯一。
@@ -107,9 +103,5 @@ Grape借鉴了Beanstalkd的任务管理机制，因此在Grape中，延迟任务
 
 ## 其它文档
 
-- [快速开始](Quick.md)
+- [快速开始](Quick)
 - [完整 API](https://documenter.getpostman.com/view/8030511/SVYoufE8)
-
-## License
-
-Grape is released under the [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0).
